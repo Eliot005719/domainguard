@@ -1,0 +1,3 @@
+<resources>
+    <string name="application_blocking_accessibility_description">Detects foreground application changes to enforce timed restrictions selected by the device user. It does not read screen content.</string>
+</resources>
